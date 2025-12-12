@@ -176,16 +176,3 @@ sudo systemctl restart fakesmtp
 sudo systemctl restart fakesmtp-web
 
 🎉 Deployment Complete
-
-Your current VPS setup is now fully documented:
-
-Feature Status
-Postfix real SMTP delivery ✅
-Fake SMTP capture ✅
-Mailing Pro UI ✅
-Reply-To ✅
-Attachments ✅
-SPF/DKIM/DMARC check ✅
-Delivery status tracking ✅
-Email history ✅
-systemd services ✅
